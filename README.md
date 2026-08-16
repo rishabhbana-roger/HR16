@@ -86,6 +86,19 @@ Netlify deploy
 
 These environment variables keep your Azure key server-side for the Netlify Function.
 
+Netlify CLI (optional, automated)
+
+If you prefer to create and deploy the Netlify site from your machine, install the Netlify CLI and run the included helper:
+
+```powershell
+npm install -g netlify-cli
+cd path\to\repo
+.\netlify-deploy.ps1
+```
+
+The script will create a site (or use the provided name), build the frontend, deploy the site, and optionally set the three `AZURE_OPENAI_*` environment variables.
+
+
 Verification checklist (precision controls)
 
 - Colors in CSS: `#1f3a5f` (primary navy), `#2e8b76` (accent teal), `#f5f7fa` (background), `#1a1a1a` (text).
@@ -112,4 +125,26 @@ git push -u origin main
 2. In Netlify: connect the GitHub repo, set the build command to `cd frontend && npm install && npm run build`, set publish directory to `frontend/dist`, and set the three environment variables from `.env.example` under Project → Settings → Environment.
 
 3. Optional: use `run-all.ps1` to open backend and frontend locally (Windows PowerShell).
+
+Push helper
+
+To push this repository to GitHub from your machine, run:
+
+```powershell
+.\push-to-github.ps1
+```
+
+The script will prompt for the remote URL and push the `main` branch. Ensure your Git credentials are available.
+
+Smoke test
+
+After starting the backend (and the frontend if desired), run the smoke test to verify the chat API is responding:
+
+```powershell
+.\smoke-test.ps1
+```
+
+The script posts a test message to `http://localhost:4000/api/chat` and prints the assistant reply.
+
+
 
