@@ -1,0 +1,5 @@
+[
+  { "name": "Ava Johnson", "role": "Software Engineer", "department": "Engineering", "email": "ava.johnson@example.com" },
+  { "name": "Liam Smith", "role": "Product Manager", "department": "Product", "email": "liam.smith@example.com" },
+  { "name": "Olivia Brown", "role": "HR Specialist", "department": "Human Resources", "email": "olivia.brown@example.com" }
+]

@@ -1,0 +1,4 @@
+[ 
+  { "id": 1, "type": "Vacation", "from": "2026-09-01", "to": "2026-09-07", "status": "Approved" },
+  { "id": 2, "type": "Sick", "from": "2026-08-05", "to": "2026-08-06", "status": "Pending" }
+]

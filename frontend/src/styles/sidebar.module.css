@@ -1,0 +1,5 @@
+.sidebar{ width:220px; background:var(--primary); color:white; padding:20px; box-sizing:border-box }
+.header{ font-weight:700; margin-bottom:16px }
+.sidebar ul{ list-style:none; padding:0 }
+.sidebar a{ color:rgba(255,255,255,0.9); text-decoration:none; display:block; padding:8px 0 }
+.active{ color:var(--accent); font-weight:600 }
