@@ -2,6 +2,6 @@
   "name": "peoplehub-functions",
   "version": "1.0.0",
   "dependencies": {
-    "@azure/openai": "^2.0.0"
+    "openai": "^6.0.0"
   }
 }
